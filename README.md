@@ -1,4 +1,5 @@
-## Hi there 👋
+<!-- Анимация змейки --> 
+<picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gabryelf/Gabryelf/output/github-contribution-grid-snake-dark.svg" /> <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Gabryelf/Gabryelf/output/github-contribution-grid-snake.svg" /> </picture>
 
 <!--
 **mishundelkakashka/mishundelkakashka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
